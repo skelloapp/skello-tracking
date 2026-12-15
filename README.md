@@ -13,3 +13,7 @@ Chaque version a son propre fichier et son tag : un fichier publié n'est jamais
 Envoi de la demande de démo à HubSpot, avec Zapier en secours (MAR-8). Source : `site/demo-hubspot.js` du même dépôt privé. Tags `demo-hubspot-<version>`.
 
     <script src="https://cdn.jsdelivr.net/gh/skelloapp/skello-tracking@demo-hubspot-1.1.1/skello-demo-hubspot-1.1.1.js"></script>
+
+## skello-page
+
+    <script src="https://cdn.jsdelivr.net/gh/skelloapp/skello-tracking@page-1.0.0/skello-page-1.0.0.js"></script>
