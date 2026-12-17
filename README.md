@@ -16,4 +16,4 @@ Envoi de la demande de démo à HubSpot, avec Zapier en secours (MAR-8). Source 
 
 ## skello-page
 
-    <script src="https://cdn.jsdelivr.net/gh/skelloapp/skello-tracking@page-1.1.0/skello-page-1.1.0.js"></script>
+    <script src="https://cdn.jsdelivr.net/gh/skelloapp/skello-tracking@page-1.2.0/skello-page-1.2.0.js"></script>
